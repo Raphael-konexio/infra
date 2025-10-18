@@ -1,0 +1,19 @@
+# Fichiers d'état et de configuration de Vagrant
+.vagrant/
+
+# Tokens et clés (comme vous l'avez demandé)
+node-token
+*.token
+*.secret
+secrets.yaml
+
+# Fichiers de configuration Kubernetes locaux (TRÈS IMPORTANT)
+# Ils contiennent les clés d'accès à vos clusters
+kubeconfig
+*.kubeconfig
+
+# Fichiers Terraform (pour référence future, comme votre exemple)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
